@@ -9,7 +9,7 @@
   "scripts": {
     "lint": "eslint .",
     "lint:fix": "eslint . ",
-    "build": "yarn trpc:generate || true",
+    "build": "node init && yarn trpc:generate || true",
     "trpc:generate": "yarn tsc --project tsconfig.json"
   },
   "dependencies": {
